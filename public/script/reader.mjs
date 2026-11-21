@@ -89,6 +89,17 @@ async function startReader() {
         nodes.push({text:current,start,end:visible.length});
       }
     }
+    // Alternate spell readings form a second searchable text stream.
+    for (const reading of node.querySelectorAll('ruby.spell rt')) {
+      visible += '\n';
+      const walker = document.createTreeWalker(reading, NodeFilter.SHOW_TEXT);
+      while (walker.nextNode()) {
+        const text = walker.currentNode;
+        const start = visible.length;
+        visible += text.nodeValue;
+        nodes.push({text, start, end: visible.length});
+      }
+    }
     const matched = readerMatchRanges(visible, query);
     for (const {text,start:offset,end:limit} of nodes) {
       const value = text.nodeValue;

@@ -35,16 +35,16 @@
           <h1 id="title">MAHOUTSUKAI<br />NO YORU</h1>
           <p class="dek">An English translation of TYPE-MOON’s <em>Mahoutsukai no Yoru</em>. Read Aoko, Alice, and Soujuurou’s story in MAO English alongside the original Japanese, or play it in the Steam edition.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="https://github.com/MAO-TLs/mahoyo/releases/download/v1.0.0/Mahoyo-MAO-Steam.zip">Download English patch <span aria-hidden="true">↓</span></a>
+            <a class="button button-primary" href="https://github.com/MAO-TLs/mahoyo/releases/download/v1.0.1/Mahoyo-MAO-Steam.zip">Download English patch <span aria-hidden="true">↓</span></a>
             <a class="button button-secondary" href="./script/">Script <span aria-hidden="true">→</span></a>
           </div>
-          <p class="compatibility"><span id="download-size">23.9 MB</span> · <a href="https://github.com/MAO-TLs/mahoyo/releases/tag/v1.0.0">Release notes</a> · Patch version v1.0.0 · Steam edition required · <a href="#install">Installation instructions</a></p>
+          <p class="compatibility"><span id="download-size">23.9 MB</span> · <a href="https://github.com/MAO-TLs/mahoyo/releases/tag/v1.0.1">Release notes</a> · Patch version v1.0.1 · Steam edition required · <a href="#install">Installation instructions</a></p>
         </div>
         <div aria-hidden="true"></div>
       </div>
     </section>
     <section class="release-strip" aria-label="Release information"><div class="shell release-grid">
-      <div><span class="release-label">Version</span><strong>v1.0.0</strong></div>
+      <div><span class="release-label">Version</span><strong>v1.0.1</strong></div>
       <div><span class="release-label">Script coverage</span><strong>Complete game</strong></div>
       <div><span class="release-label">Lines</span><strong>24,134</strong></div>
       <div><span class="release-label">Status</span><strong>Released</strong></div>
@@ -58,8 +58,8 @@
       <ol class="install-steps"><li><span>01</span><div><h3>Close the game and extract the ZIP</h3><p>In Steam, open the game’s Properties, choose Installed Files, and select Browse. Find the folder containing <code>WoH.exe</code>.</p></div></li><li><span>02</span><div><h3>Back up and copy the patch files</h3><p>Move the original <code>data00100.hfa</code> and <code>data00200.hfa</code> to a backup folder outside the game. Copy both files from the ZIP into their place beside <code>WoH.exe</code>.</p></div></li><li><span>03</span><div><h3>Launch normally</h3><p>Start the game and select English. The opening begins “The child gained a shadow one winter, eight years ago.”</p></div></li></ol>
       <p><a class="text-link" href="./patch-installation.txt">Read the complete installation guide <span aria-hidden="true">→</span></a></p>
       <div class="support-grid"><details><summary>Updating an earlier MAO patch</summary><p>Close the game and replace both patched archives with the files from this ZIP. Keep the original Steam archives in your backup folder.</p></details><details><summary>Removing the patch</summary><p>Close the game and restore the two original archives from your backup.</p></details><details><summary>The game still shows Japanese or old text</summary><p>Select English and confirm that both files are next to the executable in the installation you launched. Restart the game and advance to a new page.</p></details><details><summary>The game will not start</summary><p>Restore the two original archives and try the game again. You can also use Steam’s file verification to restore the retail files.</p></details></div>
-      <aside class="install-warning" id="platform-checks"><strong>Platform checks and opening movie</strong><p>An earlier build was tested through the first school scene under Wine on macOS, including word wrapping and nested quotes. The opening movie returned error <code>0x80000008</code> with both the patched and original Steam files. Choosing Yes resumed the story. Native Windows and a full playthrough are still unverified.</p></aside>
-      <details class="checksum-details"><summary>Verify the download</summary><p>ZIP SHA-256<br><code id="download-sha">bb1c8cd82d165dc717460acf66eae76af39e48e606ecf3236f29d4cf3842e990</code></p><p>PowerShell · <code>Get-FileHash .\Mahoyo-MAO-Steam.zip -Algorithm SHA256</code><br>macOS · <code>shasum -a 256 Mahoyo-MAO-Steam.zip</code></p></details>
+      <aside class="install-warning" id="platform-checks"><strong>Platform checks and opening movie</strong><p>On v1.0.1 we checked stacked spell readings and emphasis in the Steam executable under Wine on macOS. An earlier build was tested through the first school scene under Wine on macOS, including word wrapping and nested quotes. The opening movie returned error <code>0x80000008</code> with both the patched and original Steam files. Choosing Yes resumed the story. Native Windows and a full playthrough are still unverified.</p></aside>
+      <details class="checksum-details"><summary>Verify the download</summary><p>ZIP SHA-256<br><code id="download-sha">7e3d772f3ff3bed997a036e49c72085ac03421b0912bac579be2b901da37b7df</code></p><p>PowerShell · <code>Get-FileHash .\Mahoyo-MAO-Steam.zip -Algorithm SHA256</code><br>macOS · <code>shasum -a 256 Mahoyo-MAO-Steam.zip</code></p></details>
       <p class="report-link">Found a problem? <a href="mailto:mao-tls@proton.me">Email MAO</a> with the patch version, operating system, and a screenshot or reader line link. Mark story details as spoilers.</p>
     </div></section>
     <section class="section shell credits-section" aria-labelledby="credits-heading">

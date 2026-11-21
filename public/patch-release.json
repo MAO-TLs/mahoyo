@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0",
-  "tag": "v1.0.0",
+  "version": "1.0.1",
+  "tag": "v1.0.1",
   "edition": "Steam",
-  "releaseUrl": "https://github.com/MAO-TLs/mahoyo/releases/tag/v1.0.0",
-  "downloadUrl": "https://github.com/MAO-TLs/mahoyo/releases/download/v1.0.0/Mahoyo-MAO-Steam.zip",
+  "releaseUrl": "https://github.com/MAO-TLs/mahoyo/releases/tag/v1.0.1",
+  "downloadUrl": "https://github.com/MAO-TLs/mahoyo/releases/download/v1.0.1/Mahoyo-MAO-Steam.zip",
   "filename": "Mahoyo-MAO-Steam.zip",
-  "size": 23892611,
-  "sha256": "bb1c8cd82d165dc717460acf66eae76af39e48e606ecf3236f29d4cf3842e990",
+  "size": 23896236,
+  "sha256": "7e3d772f3ff3bed997a036e49c72085ac03421b0912bac579be2b901da37b7df",
   "scripts": 244,
   "passages": 24143,
   "gameLines": 24134

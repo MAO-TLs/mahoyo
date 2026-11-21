@@ -47,3 +47,22 @@
   .reader-page .reader-shell { padding-block: 24px 48px; }
   .reader-page .hit-heading { padding: 12px; }
 }
+
+.reader-page .line-text { white-space: pre-wrap; }
+.reader-page .emphasis-dots { text-emphasis: filled dot; -webkit-text-emphasis: filled dot; }
+.reader-page .line-english .spell {
+  display: inline-grid;
+  grid-template-rows: auto auto;
+  max-width: 100%;
+  vertical-align: baseline;
+  text-align: center;
+  white-space: normal;
+}
+.reader-page .spell > .spell-base { grid-area: 2 / 1; }
+.reader-page .spell > rt {
+  grid-area: 1 / 1;
+  display: block;
+  font-size: .68em;
+  line-height: 1.25;
+  align-self: end;
+}
