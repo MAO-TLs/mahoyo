@@ -1,0 +1,12 @@
+Mahoyo — MAO English script for the Steam edition
+
+Close the game. In Steam, open the game's Properties, choose Installed Files,
+and select Browse. Back up data00100.hfa and data00200.hfa outside the game
+folder. Copy the two .hfa files from this ZIP into the folder beside WoH.exe.
+Start the game and choose English.
+
+The opening should read “The child gained a shadow one winter, eight years ago.”
+Both archives are required. The first supplies the English punctuation and
+font metrics. The second supplies the translated script.
+
+To restore the retail edition, close the game and put the two backups back.
