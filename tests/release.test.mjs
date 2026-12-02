@@ -14,7 +14,7 @@ test('release and reader follow the publication navigation and version', () => {
   const release = json('patch-release.json');
   const home = read('index.html');
   const reader = read('script/index.html');
-  assert.equal(release.version, '1.0.1');
+  assert.equal(release.version, '1.0.2');
   assert.equal(release.releaseUrl, repo + '/releases/tag/v' + release.version);
   assert.equal(release.downloadUrl, repo + '/releases/download/' + release.tag + '/' + release.filename);
   for (const value of [release.releaseUrl, release.downloadUrl, release.sha256, 'GPT-6.2 Astra', 'MAHOUTSUKAI<br />NO YORU']) {
