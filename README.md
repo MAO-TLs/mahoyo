@@ -10,7 +10,7 @@ The game and reader preserve stacked spell readings, rune signs, emphasis dots, 
 
 The final patch was checked against all 24,134 game text entries. Targeted Wine tests on the current archives verified stacked readings and their spacing. In-game tests on earlier builds covered the opening, nested quotations, and word wrapping under Wine on macOS. Native Windows testing and a full playthrough are outstanding.
 
-Project lead: MAO. Translator: GPT-6.2 Astra. Special thanks: gambs.
+Project lead: MAO. Translator: GPT-6.2 Astra. Special thanks: The People.
 
 ## Site development
 
